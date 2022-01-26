@@ -1,3 +1,5 @@
 ### golang 기초
 노마드코더스 무료 강의 함께 보면서 진행
 - https://nomadcoders.co/go-for-beginners/lobby
+---
+- [go for beginners 1일차](https://github.com/hanatour/study/wiki/2022.01.26-golang-1%EC%B0%A8)
