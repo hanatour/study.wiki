@@ -3,3 +3,4 @@
 - https://nomadcoders.co/go-for-beginners/lobby
 ---
 - [go for beginners 1일차](https://github.com/hanatour/study/wiki/2022.01.26-golang-1%EC%B0%A8)
+- [go for beginners 2일차](https://github.com/hanatour/study/wiki/2022.02.09-golang-2%EC%B0%A8)
