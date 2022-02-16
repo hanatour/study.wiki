@@ -7,6 +7,7 @@
 - [codewars - go](https://www.codewars.com/?language=go)
 - [예제로 배우는 Go 프로그래밍](http://golang.site/go/article/102-HTTP-GET-%ED%98%B8%EC%B6%9C)
 - [30분 go - programmers](https://programmers.co.kr/learn/courses/13)
+- [exercism - go](https://exercism.org/tracks/go)
 ---
 - [go for beginners 1일차](https://github.com/hanatour/study/wiki/2022.01.26-golang-1%EC%B0%A8)
 - [go for beginners 2일차](https://github.com/hanatour/study/wiki/2022.02.09-golang-2%EC%B0%A8)
