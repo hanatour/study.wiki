@@ -11,6 +11,6 @@
 ---
 - [go for beginners 1일차, 쉽고 빠른 Go 시작하기](https://github.com/hanatour/study/wiki/2022.01.26-golang-1%EC%B0%A8)
 - [go for beginners 2일차, 쉽고 빠른 Go 시작하기](https://github.com/hanatour/study/wiki/2022.02.09-golang-2%EC%B0%A8)
-- [go for beginners 3일차, 쉽고 빠른 Go 시작하기](https://github.com/hanatour/study/wiki/2022.02.15-golang-3%EC%B0%A8)
+- [go for beginners 3일차, 쉽고 빠른 Go 시작하기 #2 BANK & DICTIONARY PROJECTS](https://github.com/hanatour/study/wiki/2022.02.15-golang-3%EC%B0%A8)
 - [go for beginners 4일차, Programmers 30분 Go](https://github.com/hanatour/study/wiki/2022.03.02-golang-4%EC%B0%A8)
 - [go for beginners 5일차, 쉽고 빠른 Go 시작하기 #3 URL CHECKER & GO ROUTINES](https://github.com/hanatour/study/wiki/2022.03.09-golang-5%EC%B0%A8)
