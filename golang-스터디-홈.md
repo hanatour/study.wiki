@@ -15,3 +15,4 @@
 - [go for beginners 4일차, Programmers 30분 Go](https://github.com/hanatour/study/wiki/2022.03.02-golang-4%EC%B0%A8)
 - [go for beginners 5일차, 쉽고 빠른 Go 시작하기 #3 URL CHECKER & GO ROUTINES](https://github.com/hanatour/study/wiki/2022.03.09-golang-5%EC%B0%A8)
 - [go for beginners 6일차, 쉽고 빠른 Go 시작하기 #4 JOB SCRAPPER](https://github.com/hanatour/study/wiki/2022.03.16-golang-6%EC%B0%A8)
+- [go for beginners 7일차, 쉽고 빠른 Go 시작하기 #5 WEB SERVICE](https://github.com/hanatour/study/wiki/2022.03.23-golang-7%EC%B0%A8)
