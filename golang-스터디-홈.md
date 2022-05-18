@@ -22,3 +22,4 @@
 - [golang-project #2](https://github.com/hanatour/study/wiki/2022.04.20-golang-project-%232)
 - [golang-project #3 codedeploy applications](https://github.com/hanatour/study/wiki/2022.04.27-golang-project-%233)
 - [golang-project #4 codedeploy deployments](https://github.com/hanatour/study/wiki/2022.05.11-golang-project-%234)
+- [golang-project #5 GIN + Template 예제 실습](https://github.com/hanatour/study/wiki/2022.05.18-golang-project-%235)
