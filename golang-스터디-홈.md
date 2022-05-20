@@ -11,6 +11,9 @@
 - [30분 go - programmers](https://programmers.co.kr/learn/courses/13)
 - [Go on Exercism](https://exercism.org/tracks/go)
 ---
+- [AWS SDK for Go v2](https://pkg.go.dev/github.com/aws/aws-sdk-go-v2)
+- [codedeploy](https://pkg.go.dev/github.com/aws/aws-sdk-go-v2/service/codedeploy)
+---
 - [go for beginners 1일차, 쉽고 빠른 Go 시작하기](https://github.com/hanatour/study/wiki/2022.01.26-golang-1%EC%B0%A8)
 - [go for beginners 2일차, 쉽고 빠른 Go 시작하기 #1.4 ~ #1.11](https://github.com/hanatour/study/wiki/2022.02.09-golang-2%EC%B0%A8)
 - [go for beginners 3일차, 쉽고 빠른 Go 시작하기 #2 BANK & DICTIONARY PROJECTS](https://github.com/hanatour/study/wiki/2022.02.15-golang-3%EC%B0%A8)
