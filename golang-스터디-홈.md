@@ -27,4 +27,5 @@
 - [golang-project #4 codedeploy deployments](https://github.com/hanatour/study/wiki/2022.05.11-golang-project-%234)
 - [golang-project #5 GIN + Template 예제 실습](https://github.com/hanatour/study/wiki/2022.05.18-golang-project-%235)
 - [golang-project #6 AWS 배포 목록 with GIN](https://github.com/hanatour/study/wiki/2022.05.25-golang-project-%236)
+- [golang-project #7 bojago](https://github.com/hanatour/study/wiki/2022.06.08-golang-project-%237-bojago)
 - [golang-project #8 bojago 멀티계정](https://github.com/hanatour/study/wiki/2022.06.15-golang-project-%238-bojago---%EB%A9%80%ED%8B%B0%EA%B3%84%EC%A0%95)
