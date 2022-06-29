@@ -29,3 +29,4 @@
 - [golang-project #6 AWS 배포 목록 with GIN](https://github.com/hanatour/study/wiki/2022.05.25-golang-project-%236)
 - [golang-project #7 bojago](https://github.com/hanatour/study/wiki/2022.06.08-golang-project-%237-bojago)
 - [golang-project #8 bojago 멀티계정](https://github.com/hanatour/study/wiki/2022.06.15-golang-project-%238-bojago---%EB%A9%80%ED%8B%B0%EA%B3%84%EC%A0%95)
+- [golang-project #9 bojago contribution 실습](https://github.com/hanatour/study/wiki/2022.06.29-golang-project-%239-contribution-%EC%8B%A4%EC%8A%B5)
