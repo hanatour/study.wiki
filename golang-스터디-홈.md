@@ -10,6 +10,7 @@
 - [예제로 배우는 Go 프로그래밍](http://golang.site/go/article/102-HTTP-GET-%ED%98%B8%EC%B6%9C)
 - [30분 go - programmers](https://programmers.co.kr/learn/courses/13)
 - [Go on Exercism](https://exercism.org/tracks/go)
+- [고루틴 — Go 언어의 동시성 모델 - 이도현](https://medium.com/curg/%EA%B3%A0%EB%A3%A8%ED%8B%B4-go-%EC%96%B8%EC%96%B4%EC%9D%98-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AA%A8%EB%8D%B8-1045986cc001)
 ---
 - [AWS SDK for Go v2](https://pkg.go.dev/github.com/aws/aws-sdk-go-v2)
 - [codedeploy](https://pkg.go.dev/github.com/aws/aws-sdk-go-v2/service/codedeploy)
